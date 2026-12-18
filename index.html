@@ -3,9 +3,9 @@
 <body><main><header><img src="./cat.svg" width="58" height="58" alt=""><div><p class="kicker">QUEBRA-CABEÇA DE LÓGICA</p><h1>Meowdoku</h1></div></header>
 <p class="rules">Coloque <strong>um gato por linha, coluna e região</strong>. Eles não podem se tocar, nem na diagonal.</p>
 <div class="settings"><label for="size">Tabuleiro</label><select id="size"><option value="6">6 × 6</option><option value="7">7 × 7</option><option value="8">8 × 8</option></select><button type="button" id="new">Novo jogo</button><button type="button" id="daily">Desafio do dia</button></div>
-<div class="score"><span id="mode">Jogo livre</span><strong id="count"></strong></div>
+<div class="score"><span id="mode">Jogo livre</span><strong id="count"></strong><span id="hearts" role="img" aria-label="3 vidas">♥♥♥</span></div>
 <div id="board" role="group" aria-label="Tabuleiro" aria-describedby="controls"></div>
 <p id="status" role="status"></p>
-<div class="tools" role="group" aria-label="Controles"><button type="button" id="cat" aria-pressed="true">🐱 Gato</button><button type="button" id="mark" aria-pressed="false">× Marcar</button><button type="button" id="undo">Desfazer</button><button type="button" id="hint">Dica</button></div>
-<p id="controls">Escolha uma ferramenta e toque numa casa. No teclado, use as setas e pressione Enter. Clique direito para marcar.</p>
-<footer>Sem anúncios, sem cadastro. Seu progresso fica neste navegador.</footer></main><noscript>Ative o JavaScript para jogar.</noscript><script type="module" src="./app.mjs"></script></body></html>
+<div class="tools" role="group" aria-label="Controles"><button type="button" id="undo">Desfazer marcação</button><button type="button" id="hint">Dica</button><button type="button" id="restart">Reiniciar</button></div>
+<p id="controls"><strong>Um toque</strong> marca ou apaga o ×. <strong>Dois toques</strong> colocam um gato. Arraste para marcar várias casas. Clique direito também coloca um gato. No teclado, use as setas, Enter para marcar e G para colocar.</p>
+<footer>Versão independente, sem anúncios e sem cadastro. Seu progresso fica neste navegador.</footer></main><noscript>Ative o JavaScript para jogar.</noscript><script type="module" src="./app.mjs"></script></body></html>
